@@ -50,3 +50,21 @@ Pair<String, String> skinData = skinAPI.getSkinFromID("cool_skin");
 String texture = skinData.getLeft();
 String signature = skinData.getRight();
 ```
+
+## 👤 getPlayerSkin(String key)
+
+Retorna a textura e a assinatura da skin associada a um jogador.
+
+**Parâmetros:**
+
+    key: UUID ou nome do jogador
+
+**Retorno:**
+
+    Pair<String, String> com texture e signature
+
+**Exemplo:**
+
+```java
+Pair<String, String> playerSkin = skinAPI.getPlayerSkin("playerUUID");
+```
