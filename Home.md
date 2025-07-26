@@ -1,0 +1,1 @@
+Seja bem-vindo a wiki oficial do # NeonSkins, aqui você pode ver como utilizar corretamente a API do NeonSkins com exemplos de uso e aplicações para os seus add-ons relacionados a este plugin.
