@@ -33,3 +33,20 @@ Aplica uma skin ao jogador a partir de um nick Mojang ou URL de uma skin.
 ```java
 skinAPI.applySkin(player, "Notch");
 skinAPI.applySkin(player, "https://mineskin.eu/skin/12345");
+```
+
+## 🆔 getSkinFromID(String skinId)
+
+Obtém uma skin armazenada no cache do plugin a partir de seu ID.
+
+**Retorno:**
+
+    Pair<String, String> com texture e signature
+
+**Exemplo:**
+
+```java
+Pair<String, String> skinData = skinAPI.getSkinFromID("cool_skin");
+String texture = skinData.getLeft();
+String signature = skinData.getRight();
+```
