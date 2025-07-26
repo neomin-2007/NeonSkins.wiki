@@ -45,12 +45,6 @@ if (success) {
     player.sendMessage("§cFalha ao aplicar a skin.");
 }
 ```
-
-**Validações:**
-- Verifica se o player não é `null`
-- Confirma que texture e signature não estão vazios
-- Retorna `false` para parâmetros inválidos
-
 ---
 
 ### 🌐 applySkin(Player player, String nickOrURL)
