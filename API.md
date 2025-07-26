@@ -77,9 +77,7 @@ boolean success2 = api.applySkin(player, "3110d0a38eb64a3aaf33225719c2f855");
 
 **URLs Suportadas:**
 - Nicks oficiais do Minecraft
-- Links do MineSkin.eu
-- URLs diretas para imagens PNG (64x64 ou 64x32)
-- NameMC e outros serviços compatíveis
+- UUID único da URL do MineSkin.org
 
 ---
 
