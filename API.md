@@ -1,10 +1,21 @@
 ### 📦 Obtendo a Instância da API
 ```java
-// Obter instância do plugin
-NeonSkins neonSkinsPlugin = (NeonSkins) Bukkit.getPluginManager().getPlugin("NeonSkins");
 
-// Obter a API
-NeonSkinAPI skinAPI = neonSkinsPlugin.getAPI();
+    private NeonSkins neonSkins;
+
+    public void registerNeonSkins() {
+        RegisteredServiceProvider<Administrator> rsp = getServer().getServicesManager().getRegistration(NeonSkins.class);
+        if (rsp != null) {
+            neonSkins = rsp.getProvider();
+            getLogger().info("§aNeonSkins encontrado! Conectado com sucesso.");
+        } else {
+            getLogger().severe("§cNeonSkins não encontrado. Verifique se o plugin está instalado.");
+            Bukkit.getPluginManager().disablePlugin(this);
+            return;
+        }
+    }
+
+NeonSkinAPI skinAPI = new NeonSkinAPI(neonSkins);
 ```
 
 ---
