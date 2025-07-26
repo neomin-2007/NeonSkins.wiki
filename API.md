@@ -61,10 +61,7 @@ Aplica uma skin usando nickname do Minecraft ou URL de skin.
 boolean success1 = api.applySkin(player, "Notch");
 
 // Aplicar skin por URL do MineSkin
-boolean success2 = api.applySkin(player, "https://mineskin.eu/skin/123456");
-
-// Aplicar skin por URL de imagem
-boolean success3 = api.applySkin(player, "https://example.com/my-skin.png");
+boolean success2 = api.applySkin(player, "3110d0a38eb64a3aaf33225719c2f855");
 ```
 
 **URLs Suportadas:**
