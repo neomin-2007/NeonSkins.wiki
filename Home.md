@@ -1,4 +1,4 @@
-# 🌈 NeonSkins - Wiki Oficial
+# 🧪 NeonSkins - Wiki Oficial
 
 Bem-vindo à wiki oficial do **NeonSkins**!  
 Aqui você encontrará informações sobre como utilizar corretamente a API do NeonSkins, incluindo exemplos de uso e aplicações para seus add-ons relacionados a este plugin.
