@@ -1,6 +1,6 @@
 ### 🧰 Métodos da API
 
-## 🎭 `applySkin(Player player, String skinId, String texture, String signature)`
+## 🎭 applySkin(Player player, String skinId, String texture, String signature)
 
 Aplica uma skin ao jogador usando diretamente a textura e assinatura base64.
 
